@@ -1,4 +1,4 @@
-# omarchy-instant-fullscreen-switch
+# taomarchy-instant-fullscreen-switch
 
 Cycling from a fullscreen window to the next one (Alt + Tab) hands fullscreen
 over at once in Omarchy.
@@ -16,13 +16,13 @@ over at once in Omarchy.
 ## Install
 
 ```bash
-git clone https://github.com/praxis-dev/omarchy-instant-fullscreen-switch ~/.local/share/omarchy-instant-fullscreen-switch
+git clone https://github.com/praxis-dev/taomarchy-instant-fullscreen-switch ~/.local/share/taomarchy-instant-fullscreen-switch
 ```
 
 Add this line to `~/.config/hypr/bindings.lua`:
 
 ```lua
-dofile(os.getenv("HOME") .. "/.local/share/omarchy-instant-fullscreen-switch/instant-fullscreen-switch.lua")
+dofile(os.getenv("HOME") .. "/.local/share/taomarchy-instant-fullscreen-switch/instant-fullscreen-switch.lua")
 ```
 
 Then apply and check:
@@ -67,7 +67,7 @@ focus, as before.
 Hyprland keeps two fullscreen states per window: the one it lays the window
 out by and the one it tells the app. Both are carried over, so a window held
 below the bar by
-[omarchy-bar-always-visible](https://github.com/praxis-dev/omarchy-bar-always-visible)
+[taomarchy-bar-always-visible](https://github.com/praxis-dev/taomarchy-bar-always-visible)
 hands over the same way.
 
 Moving focus with the arrow keys or the mouse still goes through Hyprland's
